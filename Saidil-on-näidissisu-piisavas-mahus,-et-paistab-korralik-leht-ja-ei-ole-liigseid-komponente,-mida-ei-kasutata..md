@@ -1,0 +1,1 @@
+Olen loonud kolme eraldi lehte ning viitasin nendele menüüs. Liigsed komponendid puuduvad.

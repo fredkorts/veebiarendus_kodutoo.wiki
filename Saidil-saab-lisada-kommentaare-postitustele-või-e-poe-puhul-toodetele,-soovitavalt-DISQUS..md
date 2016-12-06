@@ -1,0 +1,1 @@
+Kõigil kasutajatel on Drupalis valik kas lubada või keelata kommentaare individuaal postitustel, kuid hetkel on vaikimisi lubatud kõikidele postitustele.

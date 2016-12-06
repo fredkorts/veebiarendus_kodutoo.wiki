@@ -1,0 +1,1 @@
+Saidil oli kontaktivorm juba automaatselt lubatud. Ainuke asi mis oli puudu on reCAPTCHA, selle tuli alla laadida ja aktiveerida. Nüüd see on kontaktivormi küljes. Kontaktivormi saab ligi footeri "Contact" kaudu.

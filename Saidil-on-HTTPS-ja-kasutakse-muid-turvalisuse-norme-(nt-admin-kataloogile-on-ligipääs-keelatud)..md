@@ -1,0 +1,1 @@
+Drupalil on juba korralikud turalisuse lahendused paigas baas installil, aga igaks juhuks muutsin oma administraatori kasutaja parooli, ning lõin uue gruppi “Assigned Administrator”, millel muutsin ligipääsu seadeid, sest tekitas muret kui kerge on administratiiv õigustega kasutajal kustutada teist administraatorit, seega piirasin selle rolli õiguseid.
